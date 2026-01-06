@@ -26,9 +26,13 @@ button {
 
 .activeButton {
     background-color: white;
+    color: rgb(212, 120, 0);
 }
 
 #content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     background-color: grey;
     flex: 1;
     width: 100%;
@@ -36,4 +40,93 @@ button {
 
 footer {
     height: 30px;
+    color: white;
+    padding: 5px;
+}
+
+#container {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    margin: 50px;
+    border-radius: 50px;
+    background-color: rgb(49, 49, 49);
+    height: 90%;
+    width: 50%;
+    color: white;
+    text-align: center;
+    box-shadow: 5px 5px 10px rgb(20, 20, 20);
+}
+
+#restaurantName {
+    width: 100%;
+    font-size: 30px;
+    font-weight: bolder;
+    text-align: center;
+}
+
+.cell {
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    background-color: rgb(212, 120, 0);
+    border-radius: 10px;
+    color: black;
+    padding: 20px;
+    box-shadow: 5px 5px 10px rgb(20, 20, 20);
+}
+
+.cellTitle {
+    text-align: left;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+ul {
+    margin-block-end: 0em;
+    margin-block-start: 0em;
+    padding-inline-start: 0px;
+}
+
+li {
+    list-style-type: none;
+}
+
+#menu {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.menuChapter{
+    font-size: 30px;
+    font-weight: bold;
+    text-align: left;
+    margin: 20px;
+}
+
+.price {
+    text-align: right;
+    font-weight: bold;
+}
+
+#container li {
+    padding-left: 40px;
+    padding-right: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.menuCategory {
+    background-color: rgb(212, 120, 0);
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgb(19, 19, 19);
+}
+
+#contact {
+    font-size: 100px;
+    font-style: italic;
+    text-align: center;
+    font-weight: bold;
 }
