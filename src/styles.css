@@ -25,15 +25,18 @@ button {
 }
 
 .activeButton {
-    background-color: white;
+    background-color: rgb(180, 180, 180);
     color: rgb(212, 120, 0);
+    font-weight: bold;
+    border-color: rgb(180, 180, 180);
+    font-size: 20px;
 }
 
 #content {
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: grey;
+    background-color: rgb(180, 180, 180);
     flex: 1;
     width: 100%;
 }
