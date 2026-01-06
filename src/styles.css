@@ -1,0 +1,39 @@
+body {
+    background-color: rgb(49, 49, 49);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 97vh;
+}
+
+nav, header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30px;
+}
+button {
+    margin-left: 20px;
+    margin-right: 20px;
+    width: 100px;
+    height: 30px;
+    border: 1px solid grey;
+    border-radius: 10px 10px 0px 0px;
+    background-color: rgb(80, 80, 80);
+    color: white;
+}
+
+.activeButton {
+    background-color: white;
+}
+
+#content {
+    background-color: grey;
+    flex: 1;
+    width: 100%;
+}
+
+footer {
+    height: 30px;
+}
